@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi there, I'm Alex 👋
+
+[Google Scholar](https://scholar.google.com/citations?user=iqy6EXsAAAAJ&hl=en)
+
+I'm a chemist and a chemical engineer by training, with a primary focus on computational chemistry. In a past life, I was an academic: I earned my PhD in chemical engineering at University of Florida and did a postdoc in the Department of Materials Science and Engineering at MIT. Now, I work at a startup in New York City called [Mirror Physics](https://mirrorphysics.com/). I mostly write Python code, but occasionally dabble in Rust.
 
 <!--
 **ajhoffman1229/ajhoffman1229** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
